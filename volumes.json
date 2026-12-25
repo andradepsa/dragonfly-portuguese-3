@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly-portuguese",
+    "dragonfly-portuguese-2",
+    "dragonfly-portuguese-3"
+  ],
+  "active": "dragonfly-portuguese",
+  "next": "dragonfly-portuguese-2",
+  "after_next": "dragonfly-portuguese-3",
+  "limit_bytes": 1000000000
+}

@@ -1,0 +1,12 @@
+{
+  "project": "Dragonfly Portuguese",
+  "discipline": "Portuguese",
+  "volume": 3,
+  "repository": "dragonfly-portuguese-3",
+  "previous_volume": "dragonfly-portuguese-2",
+  "active_until_full": "dragonfly-portuguese",
+  "next_volume": "dragonfly-portuguese-2",
+  "after_next_volume": "dragonfly-portuguese-3",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
